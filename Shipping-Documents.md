@@ -50,8 +50,7 @@ Steps:
 1. import the generated text file to CP portal
 1. Print copy for driver
 
- 
-
+# Documents table
 |  | Email<br> Carrier |Paper<br>Driver | Paper<br>On Box |Parcel|Load|Note|
 |--|:--:|:--:|:--:|:--:|:--:|:--:|
 | BOL | x | x | x ||x| 
@@ -61,11 +60,6 @@ Steps:
 |EOD Report|x|x||||Fedex driver not needed |
 |Letter mail|x|x||||Import .txt to CP portal |
 
-
-
-
-
-  
 
 [Back Home](/Shipping)
 
